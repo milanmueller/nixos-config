@@ -12,6 +12,14 @@
   "Mario Basler" = [
     "Jede Seite hat zwei Medaillen."
     "Das habe ich ihm dann auch verbal gesagt."
+    "Füße - geblutet"
+  ];
+  "Dumbledore" = [
+    "Liebe, Harry"
+  ];
+  "Arno Dübel" = [
+    "Mach ich nich"
+    "Elmshorn - hahahaha"
   ];
   "Friedrich Nietzsche" = [
     "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können."
@@ -33,7 +41,6 @@
     "Spieler waren schwach wie eine Flasche leer!"
   ];
   "Karl Valentin" = [
-    "Es ist schon alles gesagt, nur noch nicht von allen."
     "Kunst ist schön, macht aber viel Arbeit."
   ];
   "Helmut Schmidt" = [
