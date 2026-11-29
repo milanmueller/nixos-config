@@ -62,6 +62,8 @@ in
     })
     zen-browser
     proton-authenticator
+    upscayl
+    photocraft
   ];
 
   home.sessionVariables = {
