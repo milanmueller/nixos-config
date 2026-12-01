@@ -21,9 +21,6 @@
     "Mach ich nich"
     "Elmshorn - hahahaha"
   ];
-  "Friedrich Nietzsche" = [
-    "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können."
-  ];
   "Arthur Schopenhauer" = [
     "Der Mensch kann zwar tun, was er will, aber er kann nicht wollen, was er will."
     "Das Schicksal mischt die Karten, und wir spielen."
