@@ -56,6 +56,27 @@
             entryPoints = [ "websecure" ];
             tls.certResolver = "letsencrypt";
           };
+          # Stalwart: JMAP/auth endpoints must be reachable by Bulwark and mail clients without
+          # Authelia (cross-origin XHR can't follow its login redirect); only the admin UI is gated.
+          stalwart = {
+            rule = "Host(`mail.milanmueller.de`)";
+            service = "stalwart";
+            entryPoints = [ "websecure" ];
+            tls.certResolver = "letsencrypt";
+          };
+          stalwart-admin = {
+            rule = "Host(`mail.milanmueller.de`) && PathPrefix(`/admin`)";
+            service = "stalwart";
+            entryPoints = [ "websecure" ];
+            tls.certResolver = "letsencrypt";
+            middlewares = [ "authelia" ];
+          };
+          bulwark = {
+            rule = "Host(`webmail.milanmueller.de`)";
+            service = "bulwark";
+            entryPoints = [ "websecure" ];
+            tls.certResolver = "letsencrypt";
+          };
           authelia = {
             rule = "Host(`auth.milanmueller.de`)";
             service = "authelia";
@@ -76,6 +97,12 @@
           };
           mealie = {
             loadBalancer.servers = [ { url = "http://localhost:${toString webParams.internalPorts.mealie}"; } ];
+          };
+          bulwark = {
+            loadBalancer.servers = [ { url = "http://localhost:${toString webParams.internalPorts.bulwark}"; } ];
+          };
+          stalwart = {
+            loadBalancer.servers = [ { url = "http://localhost:${toString webParams.internalPorts.stalwart}"; } ];
           };
           authelia = {
             loadBalancer.servers = [

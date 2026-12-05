@@ -220,6 +220,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -255,12 +271,15 @@
       }
     },
     "secrets": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
       "locked": {
-        "lastModified": 1792933897,
-        "narHash": "sha256-QAarLRhhG34ShTI9L/c0rYX+JB+S3v/hXzr7vlA7ZyQ=",
+        "lastModified": 1795973206,
+        "narHash": "sha256-eY5m1LrrU9uMJDNBlHhAU1f0vDdnAtf+bUlc6sSJGcA=",
         "ref": "refs/heads/main",
-        "rev": "8b929f3d0ff5d89b0913b467642153961ed4c7a7",
-        "revCount": 25,
+        "rev": "9cfb86a6c7af3590437c1b80ea0e168ac93b2f79",
+        "revCount": 26,
         "type": "git",
         "url": "ssh://git@github.com/milanmueller/nixos-secrets.git"
       },
